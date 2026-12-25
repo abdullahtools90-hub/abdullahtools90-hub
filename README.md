@@ -52,6 +52,16 @@
 
 > Every contribution should leave a project better than I found it.
 
+### First merged contribution
+
+My first merged pull request landed in [KeyShield](https://github.com/memostudycode/KeyShield/pull/30), where I added clear skip reasons for every file the monitor skips. The maintainer sent this appreciation certificate:
+
+<div align="center">
+
+<img src="https://github.com/user-attachments/assets/f742c921-33ed-4da3-ad24-0a1ccd9de398" alt="KeyShield appreciation certificate" width="520" />
+
+</div>
+
 ## Connect With Me
 
 <div align="center">
